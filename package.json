@@ -19,7 +19,7 @@
         "@react-navigation/web": "^1.0.0-alpha.9",
         "@storybook/addon-knobs": "^5.2.4",
         "@storybook/addon-notes": "^5.2.4",
-        "expo": "^35.0.0",
+        "expo": "^48.0.0",
         "expo-asset": "^7.0.0",
         "expo-constants": "^7.0.0",
         "expo-font": "^7.0.0",
